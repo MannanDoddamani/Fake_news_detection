@@ -27,7 +27,7 @@ This project processes news headlines and article bodies, cleans the raw text, c
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/MannanDoddamani/Fake_news_detection
    cd Fake_news_detection
    ```
 
